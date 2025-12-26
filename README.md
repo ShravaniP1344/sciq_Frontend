@@ -1,58 +1,45 @@
-# Sciqus Static Frontend
+# Harbor Living — Waterfront Apartments (Static Frontend)
 
-A clean, modern, fully static landing page designed to be easy to present in interviews. No build tools required — just open `index.html`.
+Modern, responsive static site showcasing apartment rentals with a desktop sidebar and mobile hamburger. No build tools required — open `index.html`.
 
-## Run
+## Run Locally
 
-- Double-click `index.html` to open in your browser, or serve locally to avoid any CORS/font issues.
-
-Windows PowerShell example using Python (if installed):
+- Double-click `index.html` to open in your browser, or serve locally for testing.
 
 ```powershell
-# From the project folder
-python -m http.server 5173
-# then open http://localhost:5173
+cd "c:\Users\Shravani\Documents\Sciqus Frontend"
+Start-Process "$PWD\index.html"
 ```
 
-Node.js (if installed):
-
+Optional server (Node):
 ```powershell
-# Install once
-npm -g install serve
-# Run
-serve -l 5173
+npm.cmd -g install serve
+npx.cmd serve -l 5173 .
 ```
+
+## Deploy (GitHub Pages)
+
+This repo includes a Pages workflow (`.github/workflows/pages.yml`). To publish:
+- Open GitHub → Repo Settings → Pages → Set "Deploy from a branch" or "GitHub Actions".
+- If using Actions, the workflow will deploy on every push to `main`.
+- Your site will be live at `https://ShravaniP1344.github.io/sciq_Frontend/` once Pages is enabled.
 
 ## Structure
 
-- `index.html`: Semantic HTML with accessible navigation and sections
-- `styles/styles.css`: Theme tokens, layout, components, responsive rules
-- `scripts/main.js`: Small progressive enhancements (menu, smooth scroll)
+- `index.html`: Header, desktop sidebar, six content containers (gallery, highlights, floor plans, location, inquire, amenities)
+- `styles/styles.css`: Theme tokens, 12-col grid, components, responsive rules
+- `scripts/main.js`: Sidebar toggle, smooth scroll, reusable slider logic
+- `PRESENTATION.md`: Architecture overview and interview Q&A notes
 
 ## Design Principles
 
-- Accessible: skip link, focus styles, high contrast, semantic tags
-- Responsive: mobile-first grid system, fluid typographic scale
-- Performant: no heavy frameworks or runtime dependencies
-- Maintainable: CSS custom properties (tokens), small and readable files
+- Accessible: skip link, visible focus, semantic tags, ARIA on controls
+- Responsive: mobile-first single column; desktop 12-col grid with sidebar
+- Performant: minimal JS, optimized layout, lazy imagery
+- Maintainable: CSS custom properties (tokens) + small components
 
-## Customizing to Your Brief
+## Customization
 
-- Replace section copy to match the PDF’s required content.
-- If specific colors are mandated, update CSS tokens in `:root`.
-- If external assets are provided, add them under `assets/` and reference from HTML.
-- If the brief disallows external fonts, remove Google Fonts link and rely on system fonts.
-
-## Talking Points (for interview)
-
-- Why static: reduces complexity, easy to host anywhere, fastest path to value.
-- Accessibility: keyboard nav, visible focus, ARIA where helpful, color contrast.
-- Responsive strategy: mobile-first CSS grid, container widths, spacing scale.
-- CSS architecture: utility helpers + small components; tokens for theming.
-- JS discipline: only for enhancement (menu toggle, smooth scrolling).
-- Performance: minimal JS, no runtime framework, small CSS, lazy assets (if added).
-
-## Notes
-
-- The design intentionally uses system-safe choices; you can swap branding/colors in minutes.
-- This is a baseline; once you share the PDF’s constraints, we’ll tailor sections to match exactly.
+- Update colors in `:root` to match brand
+- Replace gallery images (royalty-free sources) and copy per property
+- Hook up actions (inquire/apply) to a backend or form service if needed

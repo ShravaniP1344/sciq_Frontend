@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Harbor Living — Waterfront Apartments</title>
+    <meta name="description" content="Modern waterfront apartments for rent in the heart of the harbor district." />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/styles.css" />
+    <script defer src="scripts/main.js"></script>
+  </head>
+
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header" aria-label="Primary">
+      <div class="container header-inner">
+        <a href="#main" class="brand" aria-label="Harbor Living Home">
+          <span class="brand-mark" aria-hidden="true">◆</span>
+          <span class="brand-text">Harbor Living</span>
+        </a>
+
+        <div class="header-actions">
+          <button class="btn btn-ghost sidebar-trigger" data-sidebar-toggle aria-expanded="false" aria-controls="sidebar">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            Menu
+          </button>
+          <a class="btn btn-primary" href="#container1">View Apartments</a>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      <div class="app-shell">
+        <aside class="sidebar" id="sidebar" aria-label="Sidebar navigation">
+          <div class="sidebar-brand">
+            <span class="brand-mark" aria-hidden="true">◆</span>
+            <div class="stack">
+              <span class="brand-text">Apartment Tour</span>
+              <span class="muted small">Find Your Home</span>
+            </div>
+          </div>
+          <nav class="sidebar-nav">
+            <a href="#container1">Gallery</a>
+            <a href="#container2">Highlights</a>
+            <a href="#container3">Floor Plans</a>
+            <a href="#container4">Location</a>
+            <a href="#container5">Inquire</a>
+            <a href="#container6">Amenities</a>
+          </nav>
+        </aside>
+        <div class="sidebar-overlay" data-sidebar-overlay></div>
+
+        <div class="content">
+          <section class="section intro">
+            <div class="container">
+              <div class="intro-header">
+                <div class="stack gap-8">
+                  <p class="pill">Modern apartments by the harbor</p>
+                  <h1 class="h1">Premium waterfront living with stunning harbor views.</h1>
+                  <p class="lead">Discover spacious layouts, designer finishes, and exclusive amenities in the heart of the waterfront district. Move-in ready apartments available now.</p>
+                </div>
+                <div class="intro-meta">
+                  <div>
+                    <span class="muted small">Starting at</span>
+                    <strong>$2,400/month</strong>
+                  </div>
+                  <div>
+                    <span class="muted small">Available</span>
+                    <strong>Studio - 3 BR</strong>
+                  </div>
+                  <div>
+                    <span class="muted small">Lease terms</span>
+                    <strong>Flexible 6-12 months</strong>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section class="section workspace">
+            <div class="container">
+              <div class="grid grid-12 main-grid">
+                <article id="container1" class="card span-8 slider" data-slider>
+                  <div class="card-header row space-between">
+                    <div class="row gap-12 v-center">
+                      <span class="pill">Gallery</span>
+                      <h3 class="h4">Apartment showcase</h3>
+                    </div>
+                  </div>
+                  <div class="slider-viewport">
+                    <div class="slider-track">
+                      <figure class="slide">
+                        <img src="https://images.unsplash.com/photo-1505691938895-1758d7feb511?auto=format&fit=crop&w=1400&q=80" alt="Modern waterfront home exterior" loading="lazy" />
+                        <figcaption>Modern waterfront facade with floor-to-ceiling glass.</figcaption>
+                      </figure>
+                      <figure class="slide">
+                        <img src="https://images.unsplash.com/photo-1505691938895-1758d7feb511?auto=format&fit=crop&w=1400&q=80&sat=-35" alt="Open living room with harbor views" loading="lazy" />
+                        <figcaption>Open living with harbor views and natural light.</figcaption>
+                      </figure>
+                      <figure class="slide">
+                        <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1400&q=80" alt="Designer kitchen" loading="lazy" />
+                        <figcaption>Chef’s kitchen with stone island and matte fixtures.</figcaption>
+                      </figure>
+                    </div>
+                    <div class="slider-controls">
+                      <button type="button" class="slider-btn" data-prev aria-label="Previous slide">‹</button>
+                      <button type="button" class="slider-btn" data-next aria-label="Next slide">›</button>
+                    </div>
+                    <div class="slider-dots" aria-label="Slide navigation"></div>
+                  </div>
+                </article>
+
+                <article id="container2" class="card span-4">
+                  <div class="card-header row space-between">
+                    <div class="row gap-12 v-center">
+                      <span class="pill">Highlights</span>
+                      <h3 class="h4">What's included</h3>
+                    </div>
+                  </div>
+                  <div class="card-body">
+                    <p>Thoughtfully designed apartments with high-end finishes and stunning water views.</p>
+                    <ul class="bullets">
+                      <li>In-unit washer & dryer</li>
+                      <li>Floor-to-ceiling windows</li>
+                      <li>Hardwood floors & quartz countertops</li>
+                      <li>Central AC & heating</li>
+                    </ul>
+                  </div>
+                </article>
+
+                <article id="container3" class="card span-6 slider" data-slider>
+                  <div class="card-header row space-between">
+                    <div class="row gap-12 v-center">
+                      <span class="pill">Floor Plans</span>
+                      <h3 class="h4">Available layouts</h3>
+                    </div>
+                  </div>
+                  <div class="slider-viewport">
+                    <div class="slider-track">
+                      <figure class="slide">
+                        <div class="panel subtle">
+                          <h4 class="h4">Studio · 580 sq ft · $2,400/mo</h4>
+                          <p class="muted">Open layout with kitchen island and harbor views.</p>
+                        </div>
+                      </figure>
+                      <figure class="slide">
+                        <div class="panel subtle">
+                          <h4 class="h4">1 Bedroom · 780 sq ft · $3,100/mo</h4>
+                          <p class="muted">Spacious bedroom, walk-in closet, private balcony.</p>
+                        </div>
+                      </figure>
+                      <figure class="slide">
+                        <div class="panel subtle">
+                          <h4 class="h4">2 Bedroom · 1,150 sq ft · $4,200/mo</h4>
+                          <p class="muted">Two full baths, dual closets, expansive living area.</p>
+                        </div>
+                      </figure>
+                    </div>
+                    <div class="slider-controls">
+                      <button type="button" class="slider-btn" data-prev aria-label="Previous slide">‹</button>
+                      <button type="button" class="slider-btn" data-next aria-label="Next slide">›</button>
+                    </div>
+                    <div class="slider-dots" aria-label="Slide navigation"></div>
+                  </div>
+                </article>
+
+                <article id="container4" class="card span-6">
+                  <div class="card-header row space-between">
+                    <div class="row gap-12 v-center">
+                      <span class="pill">Location</span>
+                      <h3 class="h4">The neighborhood</h3>
+                    </div>
+                  </div>
+                  <div class="card-body grid grid-12 static-grid">
+                    <div class="col-span-12 md-col-span-6">
+                      <p>Prime waterfront location with restaurants, parks, and public transit at your doorstep.</p>
+                      <ul class="checklist">
+                        <li>Walk to marina, cafés, and shopping</li>
+                        <li>10 minutes to downtown by ferry</li>
+                        <li>Bike paths and waterfront trails</li>
+                      </ul>
+                    </div>
+                    <div class="col-span-12 md-col-span-6">
+                      <div class="static-visual">
+                        <div class="dot-row"><i></i><i></i><i></i><i></i></div>
+                        <div class="bar"></div>
+                        <div class="bar short"></div>
+                        <div class="bar"></div>
+                      </div>
+                    </div>
+                  </div>
+                </article>
+
+                <article id="container5" class="card span-4 actions">
+                  <div class="card-header row space-between">
+                    <div class="row gap-12 v-center">
+                      <span class="pill">Inquire</span>
+                      <h3 class="h4">Get started</h3>
+                    </div>
+                  </div>
+                  <div class="card-body row gap-12">
+                    <button class="btn btn-primary" type="button">Schedule tour</button>
+                    <button class="btn btn-ghost" type="button">Apply now</button>
+                  </div>
+                </article>
+
+                <article id="container6" class="card span-8 slider" data-slider>
+                  <div class="card-header row space-between">
+                    <div class="row gap-12 v-center">
+                      <span class="pill">Amenities</span>
+                      <h3 class="h4">Building features</h3>
+                    </div>
+                  </div>
+                  <div class="slider-viewport">
+                    <div class="slider-track">
+                      <figure class="slide">
+                        <div class="panel subtle">
+                          <h4 class="h4">Fitness center</h4>
+                          <p class="muted">24/7 gym with cardio equipment, weights, and yoga studio.</p>
+                        </div>
+                      </figure>
+                      <figure class="slide">
+                        <div class="panel subtle">
+                          <h4 class="h4">Rooftop lounge</h4>
+                          <p class="muted">Sky deck with BBQ grills, fire pits, and panoramic views.</p>
+                        </div>
+                      </figure>
+                      <figure class="slide">
+                        <div class="panel subtle">
+                          <h4 class="h4">Parking & storage</h4>
+                          <p class="muted">Secure garage parking, bike storage, package lockers.</p>
+                        </div>
+                      </figure>
+                    </div>
+                    <div class="slider-controls">
+                      <button type="button" class="slider-btn" data-prev aria-label="Previous slide">‹</button>
+                      <button type="button" class="slider-btn" data-next aria-label="Next slide">›</button>
+                    </div>
+                    <div class="slider-dots" aria-label="Slide navigation"></div>
+                  </div>
+                </article>
+              </div>
+            </div>
+          </section>
+
+          <footer class="site-footer">
+            <div class="container footer-inner">
+              <a href="#main" class="brand small">
+                <span class="brand-mark" aria-hidden="true">◆</span>
+                <span class="brand-text">Harbor Living</span>
+              </a>
+              <nav class="footer-nav">
+                <a href="#container1">Gallery</a>
+                <a href="#container3">Floor Plans</a>
+                <a href="#container6">Amenities</a>
+              </nav>
+              <p class="muted small">© <span id="year"></span> Harbor Living Apartments.</p>
+            </div>
+          </footer>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>
